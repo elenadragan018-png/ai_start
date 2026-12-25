@@ -2039,6 +2039,10 @@ h2 { font-weight: 600; }
 h3[data-h="4"] { font-size: 1rem; margin: 0 0 8px; }
 h3[data-h="5"] { font-size: 0.95rem; margin: 0 0 8px; }
 .cards .card h3[data-h] { display: flex; align-items: center; gap: 8px; }
+
+/* în casete: doar titlul (primul text îngroșat) stă pe rând separat; restul rămâne în frază */
+.callout strong { display: inline; margin: 0; }
+.callout p > strong:first-child { display: block; margin-bottom: 4px; }
 </style>
 </head>
 <body>
@@ -2121,7 +2125,7 @@ h3[data-h="5"] { font-size: 0.95rem; margin: 0 0 8px; }
     <li><strong>C8.</strong> Aplicarea principiilor de integritate academică în utilizarea IA în școală.</li>
   </ul>
 
-  <span class="ref">Aliniere: Cadrul de competențe digitale pentru elevi, elaborat pe modelul DigComp 2.2 (OME nr. 6466/2024) · Planuri-cadru liceu OMEC 4350/2025 · Programe școlare OMEC 6930/2025 și 3716/2026 · Regulamentul (UE) 2024/1689 (AI Act) · Recomandat ca opțional / CDȘ „Alfabetizare în inteligență artificială”</span>
+  <span class="ref">Corelare propusă de autoare: Cadrul de competențe digitale pentru elevi, elaborat pe modelul DigComp 2.2 (OME nr. 6466/2024) · Planuri-cadru liceu OMEC 4350/2025 · Programe școlare OMEC 6930/2025 și 3716/2026 · Regulamentul (UE) 2024/1689 (AI Act) · Resursă-suport pentru opționalul național „Inteligența artificială (IA) și cetățenia digitală” (OMEC 5.808/2026)</span>
 </section>
 
 <h2 class="section-title">Lecțiile cursului</h2>
@@ -2232,19 +2236,24 @@ h3[data-h="5"] { font-size: 0.95rem; margin: 0 0 8px; }
   <section class="lesson-section">
     <p><strong>AI Start</strong> este o resursă educațională digitală deschisă (RED), concepută pentru elevii de clasa a IX-a și a X-a care studiază disciplina Informatică sau TIC. Materialul tratează conceptele de bază ale inteligenței artificiale generative prin 10 lecții progresive, fiecare conținând explicații, exemple concrete, activități interactive și verificare cu feedback explicativ.</p>
     <p>Resursa nu necesită cunoștințe anterioare de programare sau de matematică avansată. Funcționează în orice browser modern, fără instalare. Limbajul folosit este simplu și direct, cu evitarea jargonului tehnic acolo unde nu este necesar.</p>
-    <p>AI Start este resursă complementară cursului <em>Cyber Start — Securitate cibernetică pentru clasa a IX-a</em> (aceeași autoare). Poate fi parcursă independent sau ca al doilea modul al unui CDȘ extins de un an școlar dedicat alfabetizării digitale critice.</p>
+    <p>AI Start este resursă complementară cursului <em>Cyber Start — Securitate cibernetică pentru clasa a IX-a</em> (aceeași autoare). Poate fi parcursă independent sau împreună cu Cyber Start, de exemplu într-un opțional propus de școală (CDEOȘ) dedicat alfabetizării digitale critice.</p>
   </section>
 
   <section class="lesson-section">
     <h2>Corelare cu cadrul curricular în vigoare</h2>
-    <p>Resursa este aliniată cu cadrul curricular pentru învățământul liceal cu frecvență zi, în forma în vigoare începând cu anul școlar 2026–2027:</p>
+    <p>Autoarea a corelat resursa cu următoarele documente ale cadrului curricular pentru învățământul liceal cu frecvență zi, în vigoare începând cu anul școlar 2026–2027. Corelările din această secțiune sunt propuse de autoare și nu reprezintă o validare oficială a resursei.</p>
     <ul>
       <li><strong>OMEC nr. 4350/2025</strong> — privind aprobarea planurilor-cadru pentru învățământul liceal cu frecvență zi;</li>
       <li><strong>OMEC nr. 6930/2025</strong> și <strong>OMEC nr. 3716/2026</strong> — privind aprobarea programelor școlare pentru disciplinele obligatorii din trunchiul comun;</li>
       <li><strong>OME nr. 6466/2024</strong> — pentru aprobarea Cadrului de competențe digitale pentru elevi, elaborat pe modelul DigComp 2.2;</li>
       <li><strong>Regulamentul (UE) 2024/1689</strong> al Parlamentului European și al Consiliului din 13 iunie 2024 privind inteligența artificială (AI Act) — referință-cadru pentru lecția 8.</li>
     </ul>
-    <p><strong>Poziționare didactică recomandată:</strong> resursa este concepută ca <em>opțional / Curriculum la Decizia Școlii (CDȘ)</em> cu titlul „Alfabetizare în inteligență artificială”, parcurs în 1 oră/săptămână, semestrial sau anual. Poate fi utilizată complementar la disciplina TIC din trunchiul comun, pentru aprofundarea capitolelor „Societate digitală”, „Comunicare și colaborare digitală” și „Evaluarea critică a informației”.</p>
+    <p><strong>Moduri de utilizare la clasă:</strong></p>
+    <ul>
+      <li>la disciplina <strong>TIC</strong> din trunchiul comun, pentru aprofundarea capitolelor „Societate digitală”, „Comunicare și colaborare digitală” și „Evaluarea critică a informației”;</li>
+      <li>ca <strong>resursă-suport pentru opționalul național</strong> „Inteligența artificială (IA) și cetățenia digitală”, începând cu anul școlar 2027–2028 (vezi mai jos);</li>
+      <li>ca <strong>modul într-un opțional propus de școală (CDEOȘ)</strong>, parcurs 1 oră/săptămână, independent sau împreună cu Cyber Start.</li>
+    </ul>
 
     <div class="biblio-table">
       <table>
@@ -2412,7 +2421,7 @@ h3[data-h="5"] { font-size: 0.95rem; margin: 0 0 8px; }
       <li><strong>Frontal</strong>: profesorul ghidează lecția, elevii lucrează pe propriul dispozitiv sau pe ecran comun.</li>
       <li><strong>Individual</strong> (în laborator): fiecare elev parcurge în ritm propriu.</li>
       <li><strong lang="en">Flipped classroom</strong>: elevii parcurg lecția acasă; ora este folosită pentru discuții și scenarii reale.</li>
-      <li><strong>CDȘ</strong> „Alfabetizare în IA” — modul opțional independent sau combinat cu Cyber Start.</li>
+      <li><strong>Opțional (CDEOȘ)</strong>: ca resursă-suport pentru opționalul național „Inteligența artificială (IA) și cetățenia digitală” sau ca modul într-un opțional propus de școală, independent sau împreună cu Cyber Start.</li>
     </ul>
     <h3>Sugestii de extindere</h3>
     <ul>
@@ -3972,7 +3981,7 @@ Acum pentru cuvântul: "rapid"</div>
 
     <div class="callout warn">
       <span class="ico" aria-hidden="true">⚖️</span>
-      <p><strong>Articolul 22 GDPR — esențial în era IA:</strong> ai dreptul „de a nu face obiectul unei decizii bazate exclusiv pe prelucrarea automatizată [...] care produce efecte juridice ce te privesc sau te afectează în mod similar într-o măsură semnificativă”. Concret: dacă o IA îți respinge cererea de credit, candidatura, alocare școlară, ai dreptul să ceri <strong>intervenția unui om</strong>, să-ți exprimi punctul de vedere și să contești decizia.</p>
+      <p><strong>Articolul 22 GDPR — esențial în era IA:</strong> ai dreptul „de a nu face obiectul unei decizii bazate exclusiv pe prelucrarea automatizată [...] care produce efecte juridice ce te privesc sau te afectează în mod similar într-o măsură semnificativă”. Regula are excepții: o astfel de decizie este permisă dacă este necesară pentru încheierea sau executarea unui contract, dacă este autorizată prin lege (cu garanții prevăzute de acea lege) sau dacă ți-ai dat consimțământul explicit. Când decizia se bazează pe un contract sau pe consimțământul tău, operatorul trebuie să-ți asigure cel puțin dreptul de a obține <strong>intervenția unui om</strong>, de a-ți exprima punctul de vedere și de a contesta decizia. Concret: dacă un sistem automat îți respinge cererea de credit sau candidatura, poți cere ca un om să reanalizeze decizia.</p>
     </div>
   </section>
 
@@ -4009,7 +4018,7 @@ Acum pentru cuvântul: "rapid"</div>
 
     <div class="callout success">
       <span class="ico" aria-hidden="true">🎓</span>
-      <p><strong>Articolul 4 te privește direct.</strong> Din februarie 2025, AI Act a cerut furnizorilor și utilizatorilor profesionali de sisteme IA să asigure un nivel suficient de <strong>alfabetizare în IA</strong> pentru personalul lor. Omnibusul din iulie 2026 a reformulat obligația: aceștia trebuie acum să ia măsuri care <em>sprijină</em> alfabetizarea în IA a celor care folosesc sistemele în numele lor. Obligația a rămas, chiar dacă este formulată mai flexibil. Cu alte cuvinte: competența pe care o dobândești chiar acum este considerată importantă prin lege în tot spațiul european. Nu înveți asta „pentru notă” — înveți ceva ce angajatorii vor fi obligați oricum să sprijine.</p>
+      <p><strong>Articolul 4 te privește direct.</strong> Din februarie 2025, AI Act a cerut furnizorilor și implementatorilor de sisteme IA (organizațiile care dezvoltă, respectiv folosesc sisteme IA în activitatea lor) să asigure un nivel suficient de <strong>alfabetizare în IA</strong> pentru personalul lor. Omnibusul din iulie 2026 a reformulat obligația: aceștia trebuie acum să ia măsuri care <em>sprijină</em> alfabetizarea în IA a celor care folosesc sistemele în numele lor. Obligația a rămas, chiar dacă este formulată mai flexibil. Cu alte cuvinte: competența pe care o dobândești chiar acum este considerată importantă prin lege în tot spațiul european. Nu înveți asta „pentru notă” — înveți ceva ce organizațiile care dezvoltă sau folosesc sisteme IA trebuie să sprijine.</p>
     </div>
 
     <h3>Cele patru categorii de risc</h3>
@@ -4027,12 +4036,17 @@ Acum pentru cuvântul: "rapid"</div>
       </div>
       <div class="card" style="border-left: 4px solid var(--info);">
         <h3 data-h="4">ℹ️ Risc limitat (TRANSPARENȚĂ)</h3>
-        <p><strong>Exemple:</strong> chatbot-uri, deepfake-uri, conținut generat de IA. Cerința (Art. 50): utilizatorul trebuie să știe că interacționează cu o IA, iar conținutul sintetic trebuie marcat ca atare, în format lizibil automat.</p>
+        <p><strong>Exemple:</strong> chatbot-uri, deepfake-uri, conținut generat de IA. Cerința (Art. 50): persoanele trebuie informate că interacționează cu o IA (obligația furnizorului), conținutul sintetic trebuie marcat în format lizibil automat (obligația furnizorului), iar cine publică un deepfake trebuie să spună că este conținut generat sau manipulat (obligația implementatorului).</p>
       </div>
       <div class="card" style="border-left: 4px solid var(--primary);">
         <h3 data-h="4">✅ Risc minim (LIBER)</h3>
-        <p><strong>Exemple:</strong> filtru anti-spam, IA în jocuri video, recomandări de muzică. Fără reglementare specifică, doar GDPR pentru date personale.</p>
+        <p><strong>Exemple:</strong> filtru anti-spam, IA în jocuri video, recomandări de muzică. Fără obligații specifice în AI Act (în afara celor generale, cum este alfabetizarea în IA); dacă sunt prelucrate date personale, se aplică GDPR.</p>
       </div>
+    </div>
+
+    <div class="callout">
+      <span class="ico" aria-hidden="true">⚖️</span>
+      <p><strong>Cine are drepturi și cine are obligații?</strong> GDPR îți dă <strong>drepturi</strong> ție, ca persoană ale cărei date sunt prelucrate. AI Act impune în principal <strong>obligații</strong> organizațiilor: <strong>furnizorul</strong> este cel care dezvoltă sistemul IA și îl pune pe piață, iar <strong>implementatorul</strong> este cel care îl folosește în activitatea sa (de exemplu o bancă sau o școală). Obligațiile lor nu sunt aceleași, iar tu, ca elev care folosește un chatbot în scop personal, nu ești nici furnizor, nici implementator.</p>
     </div>
 
     <div class="callout">
