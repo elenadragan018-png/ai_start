@@ -2034,6 +2034,11 @@ h2 { font-weight: 600; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; color: #555; }
 }
 
+
+/* subtitluri din carduri: h3 cu aspect de nivel inferior (ierarhie fără salturi) */
+h3[data-h="4"] { font-size: 1rem; margin: 0 0 8px; }
+h3[data-h="5"] { font-size: 0.95rem; margin: 0 0 8px; }
+.cards .card h3[data-h] { display: flex; align-items: center; gap: 8px; }
 </style>
 </head>
 <body>
@@ -2207,7 +2212,7 @@ h2 { font-weight: 600; }
 
 <div class="bottom-strip">
   <div class="license-line">
-    <strong>CC BY-NC-SA 4.0</strong> · Resursă educațională deschisă. Poate fi utilizată, adaptată și redistribuită în scop educațional, cu menționarea autorului.
+    <strong>CC BY-NC-SA 4.0</strong> · Resursă educațională deschisă. Poate fi utilizată, adaptată și redistribuită în scop educațional, cu menționarea autoarei.
   </div>
   <div class="version-line">v1.4 · 11.2026</div>
 </div>
@@ -2539,11 +2544,11 @@ h2 { font-weight: 600; }
     <h3>Resurse vizuale</h3>
     <ul>
       <li><strong>Caractere Emoji</strong> — Unicode Standard. Redarea grafică e responsabilitatea sistemului de operare.</li>
-      <li><strong>Ilustrații SVG și CSS</strong> — creație originală (badge-uri, structuri vizuale).</li>
+      <li><strong>Ilustrații SVG și CSS</strong> — realizate special pentru această resursă (badge-uri, structuri vizuale).</li>
     </ul>
     <div class="callout success">
       <span class="ico" aria-hidden="true">✅</span>
-      <p><strong>Declarație privind materialele multimedia:</strong> În această resursă <strong>nu sunt utilizate</strong> imagini fotografice comerciale, materiale video, înregistrări audio, conținut generat de IA cu drepturi ambigue sau alte conținuturi multimedia supuse restricțiilor. Toate elementele vizuale sunt creație originală a autoarei, realizate prin CSS și SVG nativ.</p>
+      <p><strong>Declarație privind materialele multimedia:</strong> În această resursă <strong>nu sunt utilizate</strong> imagini fotografice comerciale, materiale video, înregistrări audio, imagini generate de IA sau alte conținuturi multimedia supuse restricțiilor de drepturi de autor. Elementele vizuale (badge-uri, scheme, structuri grafice) sunt realizate special pentru această resursă, direct în cod, prin CSS și SVG.</p>
     </div>
     <div class="callout">
       <span class="ico" aria-hidden="true">📜</span>
@@ -3104,14 +3109,14 @@ licențiat sub CC BY-NC-SA 4.0.</pre>
 
     <div class="prompt-pair">
       <div class="prompt-card bad">
-        <h5>❌ Prompt vag</h5>
+        <h3 data-h="5">❌ Prompt vag</h3>
         <div class="prompt-text">Scrie-mi un eseu despre tehnologie.</div>
         <div class="prompt-why">
           Probleme: <strong>fără subiect specific</strong>, <strong>fără audiență</strong>, <strong>fără lungime</strong>, <strong>fără ton</strong>. Răspunsul va fi un text generic cu fraze tip „tehnologia a schimbat lumea” — exact ce te aștepți de la o medie statistică.
         </div>
       </div>
       <div class="prompt-card good">
-        <h5>✅ Prompt specific</h5>
+        <h3 data-h="5">✅ Prompt specific</h3>
         <div class="prompt-text">Scrie un eseu de 400 cuvinte, ton informal, pentru un coleg de clasa a IX-a. Subiect: cum a schimbat smartphone-ul modul în care învățăm în școală — argumente pro și contra, cu 2 exemple concrete pentru fiecare.</div>
         <div class="prompt-why">
           De ce e mai bun: <strong>subiect clar</strong>, <strong>lungime precisă</strong>, <strong>audiență</strong>, <strong>ton</strong>, <strong>structură cerută</strong> (pro/contra + exemple). Răspunsul va fi mult mai util.
@@ -3125,19 +3130,19 @@ licențiat sub CC BY-NC-SA 4.0.</pre>
 
     <div class="cards">
       <div class="card">
-        <h4>🎭 ROL</h4>
+        <h3 data-h="4">🎭 ROL</h3>
         <p>Spune-i IA-ului ce „pălărie” să poarte. „Acționează ca un profesor de istorie”, „Ești un editor strict de presă”. Setează tonul, expertiza, perspectiva.</p>
       </div>
       <div class="card">
-        <h4>📋 CONTEXT</h4>
+        <h3 data-h="4">📋 CONTEXT</h3>
         <p>Spune-i cine ești, pentru cine e răspunsul, ce nu trebuie să presupună. „Sunt în clasa a IX-a”, „E pentru un coleg care nu știe ce e GDPR”.</p>
       </div>
       <div class="card">
-        <h4>🎯 SARCINĂ</h4>
+        <h3 data-h="4">🎯 SARCINĂ</h3>
         <p>Verbe clare: <em>explică, compară, listează, traduce, corectează, rezumă, propune</em>. Evită „spune-mi despre” — prea vag.</p>
       </div>
       <div class="card">
-        <h4>📐 FORMAT</h4>
+        <h3 data-h="4">📐 FORMAT</h3>
         <p>Lungime, structură, stil. „300 cuvinte”, „tabel cu 3 coloane”, „pe puncte”, „ton serios”, „cu un exemplu pentru fiecare”.</p>
       </div>
     </div>
@@ -3150,7 +3155,7 @@ licențiat sub CC BY-NC-SA 4.0.</pre>
     <p>Dacă vrei un format specific, dă-i 1–3 exemple. LLM-ul „prinde” pattern-ul mult mai bine decât din descriere abstractă.</p>
 
     <div class="prompt-card good">
-      <h5>📌 Exemplu: vrei sinonime în format JSON</h5>
+      <h3 data-h="5">📌 Exemplu: vrei sinonime în format JSON</h3>
       <div class="prompt-text">Dă-mi sinonime în format JSON. Exemple:
 "frumos" → {"sinonime": ["arătos", "drăguț", "splendid"]}
 "trist" → {"sinonime": ["mâhnit", "necăjit", "abătut"]}
@@ -4011,21 +4016,21 @@ Acum pentru cuvântul: "rapid"</div>
 
     <div class="cards">
       <div class="card" style="border-left: 4px solid var(--danger);">
-        <h4>🚫 Risc inacceptabil (INTERZIS)</h4>
+        <h3 data-h="4">🚫 Risc inacceptabil (INTERZIS)</h3>
         <p><strong>Exemple:</strong> scoringul social al persoanelor, practicat de autorități sau de companii private; manipularea comportamentală care exploatează vulnerabilitățile copiilor sau ale persoanelor cu dizabilități; identificarea biometrică la distanță, în timp real, în spații publice, în scopul aplicării legii (cu excepții strict limitate — de exemplu căutarea victimei unei răpiri).</p>
         <p style="font-size: 0.88rem; color: var(--text-muted);">Omnibusul din iulie 2026 a adăugat o interdicție nouă, care <strong>se va aplica de la 2 decembrie 2026</strong>: sistemele IA destinate generării de imagini intime fără consimțământul persoanei (NCII) și de material de abuz sexual asupra copiilor.</p>
       </div>
       <div class="card" style="border-left: 4px solid var(--warn);">
-        <h4>⚠️ Risc ridicat (REGLEMENTAT STRICT)</h4>
+        <h3 data-h="4">⚠️ Risc ridicat (REGLEMENTAT STRICT)</h3>
         <p><strong>Exemple:</strong> IA folosită în <strong>educație</strong> (admitere, repartizare, evaluare, monitorizarea examenelor), recrutare, scoring de credit, justiție, infrastructură critică, migrație. Necesită gestionarea riscului, documentație tehnică, guvernanța datelor, jurnalizare, transparență și <strong>supraveghere umană</strong>.</p>
         <p style="font-size: 0.88rem; color: var(--text-muted);">Observă: educația e pe listă. Dacă mâine școala ta ar folosi un sistem IA pentru a decide cine intră la un anumit profil, acel sistem ar intra în această categorie — cu obligația ca un om să poată verifica și corecta decizia.</p>
       </div>
       <div class="card" style="border-left: 4px solid var(--info);">
-        <h4>ℹ️ Risc limitat (TRANSPARENȚĂ)</h4>
+        <h3 data-h="4">ℹ️ Risc limitat (TRANSPARENȚĂ)</h3>
         <p><strong>Exemple:</strong> chatbot-uri, deepfake-uri, conținut generat de IA. Cerința (Art. 50): utilizatorul trebuie să știe că interacționează cu o IA, iar conținutul sintetic trebuie marcat ca atare, în format lizibil automat.</p>
       </div>
       <div class="card" style="border-left: 4px solid var(--primary);">
-        <h4>✅ Risc minim (LIBER)</h4>
+        <h3 data-h="4">✅ Risc minim (LIBER)</h3>
         <p><strong>Exemple:</strong> filtru anti-spam, IA în jocuri video, recomandări de muzică. Fără reglementare specifică, doar GDPR pentru date personale.</p>
       </div>
     </div>
@@ -4264,7 +4269,7 @@ Acum pentru cuvântul: "rapid"</div>
       <p><strong>Regula de aur a acestei sarcini:</strong> ai voie să folosești IA pentru a scrie acest text — cu o singură condiție: <strong>citează exact ce ai folosit</strong>, conform formulei din secțiunea următoare. Este un test de coerență. Un jurnal despre etica IA, scris de IA și nedeclarat, se autoinvalidează.</p>
     </div>
 
-    <h4 style="margin-top: 20px;">📊 Rubrică de evaluare</h4>
+    <h3 data-h="4" style="margin-top: 20px;">📊 Rubrică de evaluare</h3>
     <div class="biblio-table rubric-table">
       <table>
         <thead><tr><th>Criteriu</th><th>4 — Excelent</th><th>3 — Bine</th><th>2 — Suficient</th><th>1 — Insuficient</th></tr></thead>
